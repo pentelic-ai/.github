@@ -1,13 +1,11 @@
-<a href="https://pentelic.ai"><img src="assets/pentelic.jpg" alt="Pentelic. Carved, not assembled." width="100%"></a>
+<a href="https://pentelic.ai"><img src="assets/pentelic.jpg" alt="Pentelic. Apps with a pulse." width="100%"></a>
 
-## Carved, not assembled.
-
-Pentelic is an independent software studio. We make everyday software like art: one product at a time, with care for every detail.
+We are an independent software studio. We make apps that feel alive.
 
 ### Pyx
 
-**Capture what matters.** Press a shortcut and the screen holds still. Drag across what you want, let go, and you have it. A pyx is a small box for precious things, so what you capture stays on your Mac.
+**Take a better screenshot.** Pyx grabs anything on your Mac in one move, ready to mark up, pin or send. Your shots stay on your Mac.
 
-Free and open source, coming soon. We will publish the source with the first release. Until then, [try Pyx in your browser](https://pentelic.ai/pyx).
+It is free, and it is coming soon. The code opens up with the first release. Until then, [try it in your browser](https://pentelic.ai).
 
 [pentelic.ai](https://pentelic.ai) | [hello@pentelic.ai](mailto:hello@pentelic.ai)
