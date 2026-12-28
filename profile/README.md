@@ -1,11 +1,13 @@
-## Pentelic
+<a href="https://pentelic.ai"><img src="assets/pentelic.jpg" alt="Pentelic. Carved, not assembled." width="100%"></a>
 
-Open source software for an intelligent world.
+## Carved, not assembled.
 
-### Penmail
+Pentelic is an independent software studio. We make everyday software with care, precision, and a love for the details.
 
-**Every inbox. One window.** [Penmail](https://github.com/pentelic-ai/penmail) is the open source macOS mail client for people with too many inboxes: Gmail, Microsoft 365, iCloud, Fastmail and any IMAP account in one place, replying from the right address every time. Your mail stays between you and your provider.
+### Pyx
 
-Penmail is in development. Watch [the repo](https://github.com/pentelic-ai/penmail) or join the waitlist at [pentelic.ai](https://pentelic.ai).
+**Capture for macOS.** Press a shortcut, the screen freezes, and you take exactly what you want. Mark it up, redact it, pin it. Your captures stay on your Mac.
 
-[pentelic.ai](https://pentelic.ai) · [hello@pentelic.ai](mailto:hello@pentelic.ai)
+Free and open source, coming soon. We will publish the source with the first release. Until then, [try the capture demo in your browser](https://pentelic.ai/pyx).
+
+[pentelic.ai](https://pentelic.ai) | [hello@pentelic.ai](mailto:hello@pentelic.ai)
